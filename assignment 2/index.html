@@ -1,0 +1,149 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS Variable Exercises</title>
+</head>
+<body>
+
+    <div id="output-area"></div>
+
+    <script>
+        let name = "Alice";
+        let age = 30;
+        let isActive = true;
+
+        // 2
+        // 5 legal variable names
+
+        let firstName;          
+        let $price;             
+        let _counter;           
+        let var100;             
+        let reallyLongName;  
+
+        //  5 Illegal Variable Names 
+
+        // let 1stName;          
+        // let class;            
+        // let my-variable;      
+        // let #user;         
+        // let var;         
+
+        // 3a The Heading
+
+        const headingText = "Rules for naming JS variables";
+        
+        // 3b - 3e
+        const rule_b = "Variable names can only contain letters, numbers, $ and _. For example $my_1stVariable";
+        const rule_c = "Variables must begin with a letter, $, or _. For example $name, _name or name";
+        const rule_d = "Variable names are case sensitive";
+        const rule_e = "Variable names should not be JS keywords";
+
+    
+        let htmlContent = `
+            <h1>${headingText}</h1>
+            <p>${rule_b}</p>
+            <p>${rule_c}</p>
+            <p>${rule_d}</p>
+            <p>${rule_e}</p>
+        `;
+        document.getElementById('output-area').innerHTML = htmlContent;
+
+    </script>
+</body>
+</html> -->
+
+<!-- 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Math Expressions in JS</title>
+</head>
+<body>
+
+    <div id="results-output"></div>
+
+    <script>
+        
+        const num1 = 8; 
+        const num2 = 5; 
+        let outputHTML = "";
+        
+        // Addition
+        const sum = num1 + num2;
+        outputHTML += `<p>Sum of ${num1} and ${num2} is ${sum}</p>`;
+
+        // Q2
+
+        // Subtraction
+        const difference = num1 - num2;
+        outputHTML += `<p>Difference of ${num1} and ${num2} is ${difference}</p>`;
+
+        // Multiplication
+        const product = num1 * num2;
+        outputHTML += `<p>Product of ${num1} and ${num2} is ${product}</p>`;
+
+        // Division
+        const quotient = num1 / num2;
+        outputHTML += `<p>Division of ${num1} by ${num2} is ${quotient}</p>`;
+
+        // Modulus (Remainder)
+        const remainder = num1 % num2;
+        outputHTML += `<p>Modulus (Remainder) of ${num1} divided by ${num2} is ${remainder}</p>`
+
+        document.getElementById('results-output').innerHTML = outputHTML;
+
+    </script>
+</body>
+</html> -->
+
+<!-- Q3 -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS Mathematic Expressions - Part 2</title>
+</head>
+<body>
+
+    <h1>Variable Manipulation Demo</h1>
+    <div id="results-output"></div>
+
+    <script>
+        
+        let outputHTML = "";
+        let myVariable;
+
+        // b
+        outputHTML += `<p>Value after variable declaration is: ${myVariable}</p>`;
+        
+        // c d
+        myVariable = 5;
+        outputHTML += `<p>Initial value: ${myVariable}</p>`;
+
+        // e f
+        myVariable++; 
+        outputHTML += `<p>Value after increment is: ${myVariable}</p>`;
+
+        // g h
+        myVariable += 7; 
+        outputHTML += `<p>Value after addition is: ${myVariable}</p>`;
+
+    //    i j
+        myVariable--; 
+        outputHTML += `<p>Value after decrement is: ${myVariable}</p>`;
+
+        //  k l
+        const remainder = myVariable % 3; 
+        outputHTML += `<p>The remainder is: ${remainder}</p>`;
+
+        document.getElementById('results-output').innerHTML = outputHTML;
+    </script>
+</body>
+</html>
